@@ -59,7 +59,7 @@ export function Footer() {
 
         <div className="footer__bottom">
           <span>{REPRESENTATIVE[locale] ?? REPRESENTATIVE.ko} · future1070@naver.com</span>
-          <span>© 2026 KVUM. All rights reserved.</span>
+          <span>© 2026 VR Insight. All rights reserved.</span>
         </div>
       </div>
     </footer>
