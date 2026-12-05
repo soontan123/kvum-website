@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale } from 'next-intl';
-import Image from 'next/image';
+import { Link } from '@/i18n/navigation';
 
 const DISCORD_URL = 'https://discord.gg/qm7uXSjBJZ';
 
@@ -28,13 +28,9 @@ export function Footer() {
         <div className="footer__grid">
           <div className="footer__brand">
             <div className="footer__brand-row">
-              <Image
-                src="/images/brand/kvum_logo_full_w.png"
-                alt="KVUM · Korea VR User Meetup"
-                className="footer__logo"
-                width={160}
-                height={56}
-              />
+              <Link href="/" className="footer__home" aria-label="KVUM Home">
+                <span className="brand-logo" aria-hidden="true" />
+              </Link>
             </div>
             <p className="footer__desc">{FOOTER_DESC[locale] ?? FOOTER_DESC.ko}</p>
           </div>

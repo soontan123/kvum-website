@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: 'KVUM을 만드는 사람들. 국내 XR 커뮤니티를 함께 키워가는 운영팀.',
   openGraph: {
     title: 'KVUM Team · 크붐을 만드는 사람들',
-    images: ['/images/brand/kakao_profile.jpg'],
+    images: ['/images/brand/kvum-share.png'],
   },
 };
 

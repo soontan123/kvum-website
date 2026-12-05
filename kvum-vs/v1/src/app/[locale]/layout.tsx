@@ -12,13 +12,18 @@ import { PixelCat } from '@/components/PixelCat';
 import { CustomCursor } from '@/components/CustomCursor';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://kvum-website.vercel.app'),
   title: 'KVUM · Korea VR User Meetup',
   description: 'KVUM(크붐)은 Korea VR User Meetup의 약자로, 국내 XR 유저 · 개발자 · 업계 관계자가 함께하는 국내 최대 규모의 XR 유저 밋업입니다.',
   openGraph: {
     title: 'KVUM · Korea VR User Meetup',
     description: '국내 최대 규모 XR 유저 밋업. 체험하고, 소통하고, 함께 만드는 XR 무브먼트.',
     type: 'website',
-    images: ['/images/brand/kakao_profile.jpg'],
+    images: ['/images/brand/kvum-share.png'],
+  },
+  icons: {
+    icon: { url: '/images/brand/kvum_favi.png', type: 'image/png', sizes: '2500x2500' },
+    apple: { url: '/images/brand/kvum-apple-touch.png', type: 'image/png', sizes: '180x180' },
   },
 };
 
@@ -52,8 +57,6 @@ export default async function LocaleLayout({
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
           crossOrigin="anonymous"
         />
-        <link rel="icon" type="image/jpeg" href="/images/brand/kakao_profile.jpg" />
-        <link rel="apple-touch-icon" href="/images/brand/kakao_profile.jpg" />
       </head>
       <body suppressHydrationWarning>
         <Script

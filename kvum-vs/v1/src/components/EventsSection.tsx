@@ -6,6 +6,11 @@ import { Link } from '@/i18n/navigation';
 
 const SURVEY_URL = 'https://forms.gle/sv8VVm2G9os5uNUf9';
 const DISCORD_URL = 'https://discord.gg/qm7uXSjBJZ';
+const FIFTH_HISTORY = {
+  tag: '5TH',
+  date: '2026 · 10 · 03',
+  imgSrc: '/images/photos/history-5th.png',
+};
 
 type HistoryCard = {
   tag: string;
@@ -31,6 +36,9 @@ const CARDS: Record<string, HistoryCard[]> = {
     { tag: '4TH', date: '2025 · 10 · 03', imgSrc: '/images/photos/history-4th.jpg', imgAlt: '4th KVUM',
       title: '첫 XR 축제', desc: '문래 전시장에서 열린 역대 최대 규모 밋업. 기업 · 유저 · 현직자를 잇는 진정한 XR 축제의 문을 열었습니다.',
       meta: <><span><strong>역대 최대 규모</strong></span><span>문래 전시장 개최</span></> },
+    { ...FIFTH_HISTORY, imgAlt: '제5회 KVUM 행사 현장',
+      title: '다섯 번째 KVUM', desc: 'XR 유저와 개발자, 기업 관계자가 한자리에 모여 교류한 다섯 번째 KVUM 밋업.',
+      meta: <><span><strong>커뮤니티 교류</strong></span><span>서울 문래 올댓마인드</span></> },
   ],
   en: [
     { tag: '1ST', date: '2024 · 03', imgSrc: '/images/photos/history-1st.jpg', imgAlt: '1st KVUM',
@@ -45,6 +53,9 @@ const CARDS: Record<string, HistoryCard[]> = {
     { tag: '4TH', date: '2025 · 10 · 03', imgSrc: '/images/photos/history-4th.jpg', imgAlt: '4th KVUM',
       title: 'The first XR festival', desc: "Our largest-ever meetup, held at the Mullae exhibition hall. A true XR festival connecting companies, users, and professionals.",
       meta: <><span><strong>Largest ever</strong></span><span>Mullae exhibition hall</span></> },
+    { ...FIFTH_HISTORY, imgAlt: 'Scene from the fifth KVUM meetup',
+      title: 'The fifth KVUM', desc: 'XR users, developers, and company representatives came together to connect at the fifth KVUM meetup.',
+      meta: <><span><strong>Community exchange</strong></span><span>AllThatMind (Mullae, Seoul)</span></> },
   ],
   ja: [
     { tag: '1ST', date: '2024 · 03', imgSrc: '/images/photos/history-1st.jpg', imgAlt: '1st KVUM',
@@ -59,6 +70,9 @@ const CARDS: Record<string, HistoryCard[]> = {
     { tag: '4TH', date: '2025 · 10 · 03', imgSrc: '/images/photos/history-4th.jpg', imgAlt: '4th KVUM',
       title: '初の XR フェスティバル', desc: '文來展示場で開催された史上最大規模のミートアップ。企業・ユーザー・現職者をつなぐ真の XR フェスティバルの幕を開けました。',
       meta: <><span><strong>史上最大規模</strong></span><span>文來展示場</span></> },
+    { ...FIFTH_HISTORY, imgAlt: '第5回KVUMの会場の様子',
+      title: '第5回KVUM', desc: 'XRユーザー、開発者、企業関係者が一堂に会し、交流した第5回KVUMミートアップ。',
+      meta: <><span><strong>コミュニティ交流</strong></span><span>AllThatMind（ソウル・文来）</span></> },
   ],
   zh: [
     { tag: '1ST', date: '2024 · 03', imgSrc: '/images/photos/history-1st.jpg', imgAlt: '1st KVUM',
@@ -73,6 +87,9 @@ const CARDS: Record<string, HistoryCard[]> = {
     { tag: '4TH', date: '2025 · 10 · 03', imgSrc: '/images/photos/history-4th.jpg', imgAlt: '4th KVUM',
       title: '首届 XR 节日', desc: '在文来展厅举行的史上最大规模聚会，开启了连接企业 · 用户 · 从业者的真正 XR 节日。',
       meta: <><span><strong>史上最大规模</strong></span><span>文来展厅举办</span></> },
+    { ...FIFTH_HISTORY, imgAlt: '第五届 KVUM 活动现场',
+      title: '第五届 KVUM', desc: 'XR 用户、开发者和企业代表齐聚一堂，在第五届 KVUM 聚会上交流。',
+      meta: <><span><strong>社区交流</strong></span><span>AllThatMind（首尔 · 文来）</span></> },
   ],
 };
 
@@ -154,25 +171,31 @@ export function EventsSection() {
         </div>
         <h2 className="section__title">{jc.heading}</h2>
         <p className="section__lead">
-          {locale === 'ko' && '파티룸에서 시작해 대형 전시장까지 — 규모와 영향력을 함께 키워온 네 번의 밋업, 그리고 앞으로.'}
-          {locale === 'en' && 'From a party room to a full exhibition hall. Four meetups we\'ve grown through — and what\'s coming next.'}
-          {locale === 'ja' && 'パーティルームから大型展示会場まで — 規模と影響力を共に拡大してきた4回のミートアップ、そしてこれから。'}
-          {locale === 'zh' && '从派对房间到大型展厅 —— 规模与影响力共同成长的四届聚会，以及未来。'}
+          {locale === 'ko' && '파티룸에서 시작해 대형 전시장까지 — 규모와 영향력을 함께 키워온 다섯 번의 밋업, 그리고 앞으로.'}
+          {locale === 'en' && 'From a party room to a full exhibition hall. Five meetups we\'ve grown through — and what\'s coming next.'}
+          {locale === 'ja' && 'パーティルームから大型展示会場まで — 規模と影響力を共に拡大してきた5回のミートアップ、そしてこれから。'}
+          {locale === 'zh' && '从派对房间到大型展厅 —— 规模与影响力共同成长的五届聚会，以及未来。'}
         </p>
 
         <div className="history__grid">
           {cards.map(card => (
             <article className="history-card" key={card.tag}>
               <div className="history-card__media">
-                <Image src={card.imgSrc} alt={card.imgAlt} fill style={{ objectFit: 'cover' }} sizes="(max-width: 1100px) 50vw, 25vw" loading="lazy" />
+                <Image
+                  src={card.imgSrc}
+                  alt={card.imgAlt}
+                  fill
+                  sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 768px) calc(100vw - 80px), (max-width: 1100px) calc(50vw - 50px), (max-width: 1240px) calc(20vw - 32px), 216px"
+                  loading="lazy"
+                />
                 <span className="history-card__tag">{card.tag}</span>
               </div>
               <div className="history-card__body">
                 <div className="history-card__date">{card.date}</div>
                 <h3 className="history-card__title">{card.title}</h3>
                 <p className="history-card__desc">{card.desc}</p>
-                <div className="history-card__meta">{card.meta}</div>
               </div>
+              <div className="history-card__meta">{card.meta}</div>
             </article>
           ))}
         </div>

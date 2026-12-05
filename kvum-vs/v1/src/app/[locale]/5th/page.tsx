@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: '5th KVUM · 2026.10.03',
     description: '다섯 번째 KVUM이 돌아옵니다. 2026년 10월 3일, 서울 문래.',
-    images: ['/images/brand/kakao_profile.jpg'],
+    images: ['/images/brand/kvum-share.png'],
   },
 };
 
